@@ -1,0 +1,98 @@
+<!--css---cascading style sheet-->
+
+<!--css rules p=selector , declaration property-->
+
+<!--types of css-->
+<!--inline css,internal or embedded css,external css-->
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>basic of css</title>
+    <!--for internal css-->
+    <!--px is a fixed unit-->
+    <!--% is a relative unit-->
+    <!--width goes left to right-->
+    <!--normal p{} use for apply style on tag-->
+    <!--# for id-->
+    <!--. for class-->
+    <!--if we want to give same style in multiple selector p,h1{} just use comma-->
+    <style>
+        /* *{ */
+            /* margin: 0; */
+        /* } use of universal tag */
+       .blog{
+        background-color: rgb(8, 239, 239);
+       }
+        #inline2{
+            font-weight: bolder;
+        }
+        #give-id{
+            color: red;
+            text-align: center;
+        }
+        #inline{
+            font-size: larger;
+        }
+        #col{
+            background-color: aquamarine;
+            width: 50%;
+        }
+        #col2{
+            background-color: rebeccapurple;
+        }
+       
+        li{
+            background-color: rgb(3, 245, 245);
+            width: 50%;
+        }
+        .align{
+            text-align: right;
+        }
+        input{
+            font-size: large;
+        }
+        input[type="password"]{
+            color: red;
+        }
+        .css{
+            color: yellowgreen;
+        }
+       
+    </style>
+</head>
+<body>
+    <p>html is the structure of a code</p>
+    <p>ccs give design on at the structure</p>
+    <p id="give-id">uses of id</p>
+    <h3 style="color: blueviolet;">inline use of css style</h3>
+    <h4 style="background-color: yellowgreen;">there are many types of style</h4>
+    <ol>
+        <li id="inline">inline</li>
+        <li id="inline2">internal</li>
+        <li style="text-decoration: underline;">external</li>
+    </ol>
+    <p class="align" id="col">uses of class tag</p>
+    <p class="align" id="col2">it give the style on same class</p>
+
+    <form action="">
+        <input type="text" value=""><br>
+        <input type="password" name="" id="">
+    </form>
+
+    <p>span use for give style in a <span class="css">little part</span></p>
+
+    <div class="blog">
+        <h3>mr lorem</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum, magnam, ipsa, odit laborum eius blanditiis dolorum nostrum saepe perspiciatis eveniet dolor iusto fuga quidem dicta corrupti repellendus asperiores cupiditate praesentium?</p>
+    </div>
+
+</body>
+</html>
